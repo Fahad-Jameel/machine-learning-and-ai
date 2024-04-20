@@ -11,6 +11,8 @@ from gym.spaces import Box,Discrete
 
 
 
+import utils.transport
+import utils.session
 class Webgame(Env):
   
     def __init__(self):
